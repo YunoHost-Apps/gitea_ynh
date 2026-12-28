@@ -7,7 +7,7 @@ name = "Gitea"
 description.en = "Lightweight Git forge"
 description.fr = "Forge Git légère"
 
-version = "28.5.0~ynh1"
+version = "29.0.0~ynh1"
 
 maintainers = ["Josué Tille"]
 # previous_maintainers = [
@@ -67,12 +67,12 @@ ram.runtime = "100M"
     extract = false
     rename = "gitea"
 
-    armhf.url = "https://github.com/go-gitea/gitea/releases/download/v28.5.0/gitea-28.5.0-linux-arm-6"
-    armhf.sha256 = "e4b0184732fd4a422f5434f51ece4624254b5887b937b44ee7c503a38c1fdb9f"
-    arm64.url = "https://github.com/go-gitea/gitea/releases/download/v28.5.0/gitea-28.5.0-linux-arm64"
-    arm64.sha256 = "1823472792c101c23fb2c3241a62a1b49d1f18774762e6a8f3da522fa8090afe"
-    amd64.url = "https://github.com/go-gitea/gitea/releases/download/v28.5.0/gitea-28.5.0-linux-amd64"
-    amd64.sha256 = "0f42727ad4b1ead8183b4dc73e6c5163a8c95ecb4317e766e6548cd81dc2c78b"
+    armhf.url = "https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-linux-arm-6"
+    armhf.sha256 = "e53a5c4af039a636a3d7df75e1a5ce9bcb28a4267782cb7d288fdc5e1c47b340"
+    arm64.url = "https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-linux-arm64"
+    arm64.sha256 = "70d718e3a59fa846e4f5f049cc60af6c1ac1a17a08f0edcf1fa6835f317eca1a"
+    amd64.url = "https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-linux-amd64"
+    amd64.sha256 = "b06f598f712f598d0939f25eeb2899a94b301a304f3371ee2b1d842948493503"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.armhf = "^gitea-.*-linux-arm-6$"
